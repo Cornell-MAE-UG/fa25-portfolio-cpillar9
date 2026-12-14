@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Ethical Analysis of Boeing 737 MAX Crashes 
+title: Boeing 737 MAX Analysis
 description: Engineers and Society Final Project
 technologies: [Ethical Analysis]
 image: /assets/images/boeing.png
