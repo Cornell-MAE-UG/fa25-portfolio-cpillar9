@@ -3,7 +3,7 @@ layout: project
 title: Wind Turbine Design
 description: Fluids and Heat Transfer Lab Final Project
 technologies: [MATLAB, LabVIEW, Python, CAD]
-image: /assets/images/Torque-wrench.png
+image: /assets/images/FBD.png
 ---
 
 In my Fluids and Heat Transfer Lab class, I spent the semester learning about the aerodynamics and fluid mechanics of wind turbines. This culminated in a final project where I worked with a group to create wind turbine blade that met a design requirement (maximumizing power output at a wind speed of 4.7 m/s)
