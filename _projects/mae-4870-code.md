@@ -1,3 +1,11 @@
+---
+layout: project
+title: MAE 4870 Final Project Code
+description: Electric Vehicle Final Report
+technologies: [MATLAB]
+image: /assets/images/electric_vehicle.png
+---
+
 %MAE 4871 Claire Pillar
 %Electric powertrain design project
 
